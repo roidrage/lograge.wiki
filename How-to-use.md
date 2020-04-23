@@ -10,10 +10,15 @@ This is configured by the lograge initializer during the installation process
 include ::Logging::Loggable
 ```
 
-2. Set your data object
+2. Log options
+* Common Logs - The Log Type to use when no other specific type is available.
+
+Usage
 ```ruby
 
-   data = {
+include ::Logging::Loggable
+
+ data = {
         msg: 'HTTP Request with HttpParty',
         body: {
           method: 'GET',
@@ -21,4 +26,7 @@ include ::Logging::Loggable
           params: options
         }
       }
+log = ::Logging::Log::Types::Common.new.log_template(data)
+log_info(log)
 ```
+
