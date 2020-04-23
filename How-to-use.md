@@ -5,7 +5,7 @@ This is configured by the lograge initializer during the installation process
 
 ### Manual Usage
 1. Include the loggable module:
-`ruby
+```ruby
 
 include ::Logging::Loggable
-`
+```
