@@ -11,7 +11,7 @@ include ::Logging::Loggable
 ```
 
 2. Logging options
-* #### Common Logs 
+#### Common Logs 
 - The Log Type to use when no other specific type is available.
 
 Usage
@@ -26,7 +26,7 @@ data = { msg: 'Message',body: 'Body'}
 log = ::Logging::Log::Types::Common.new.log_template(data)
 log_info(log)
 ```
-* #### Exception logs 
+#### Exception logs 
 - The Log Type to use for prettier exception outputs.
 - It has benefits like line number for stack traces and such.
 
