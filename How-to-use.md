@@ -11,7 +11,8 @@ include ::Logging::Loggable
 ```
 
 2. Logging options
-* Common Logs - The Log Type to use when no other specific type is available.
+* #### Common Logs 
+- The Log Type to use when no other specific type is available.
 
 Usage
 ```ruby
@@ -25,7 +26,7 @@ data = { msg: 'Message',body: 'Body'}
 log = ::Logging::Log::Types::Common.new.log_template(data)
 log_info(log)
 ```
-* Exception logs 
-# The Log Type to use for prettier exception outputs.
-# It has benefits like line number for stack traces and such.
+* #### Exception logs 
+- The Log Type to use for prettier exception outputs.
+- It has benefits like line number for stack traces and such.
 
