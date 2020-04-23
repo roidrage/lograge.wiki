@@ -10,7 +10,7 @@ This is configured by the lograge initializer during the installation process
 include ::Logging::Loggable
 ```
 
-2. Log options
+2. Logging options
 * Common Logs - The Log Type to use when no other specific type is available.
 
 Usage
@@ -18,15 +18,14 @@ Usage
 
 include ::Logging::Loggable
 
- data = {
-        msg: 'HTTP Request with HttpParty',
-        body: {
-          method: 'GET',
-          url: url,
-          params: options
-        }
-      }
+# Set the msg and body for the log
+
+data = { msg: 'Message',body: 'Body'}
+
 log = ::Logging::Log::Types::Common.new.log_template(data)
 log_info(log)
 ```
+* Exception logs 
+# The Log Type to use for prettier exception outputs.
+# It has benefits like line number for stack traces and such.
 
